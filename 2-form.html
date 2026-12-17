@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Зворотний зв’язок · Полиця читача</title>
+  <link rel="icon" href="images/mark.svg">
+  <link rel="stylesheet" href="CSS/style.css">
+  <script defer src="JS/2-form.js"></script>
+</head>
+<body>
+  <header class="top wrap">
+    <a class="brand" href="index.html">Полиця читача</a>
+    <nav aria-label="Розділи галереї">
+      <a href="index.html">Галерея</a>
+      <a href="2-form.html" aria-current="page">Зворотний зв’язок</a>
+    </nav>
+  </header>
+  <main class="wrap contact">
+    <section>
+      <p class="eyebrow">Книжкова графіка · Відгук</p>
+      <h1>Яку книжку нам проілюструвати?</h1>
+      <p class="dim">Напишіть назву, автора та сцену, яку хочете побачити в наступній серії.</p>
+      <img src="images/more-small.webp" alt="Вітрильник у відкритому морі">
+    </section>
+    <form class="feedback-form" autocomplete="off">
+      <label>Email
+        <input type="email" name="email" autofocus placeholder="reader@example.org">
+      </label>
+      <label>Message
+        <textarea name="message" rows="8" placeholder="Моя пропозиція…"></textarea>
+      </label>
+      <div class="flow">
+        <button type="submit">Submit</button>
+        <output role="status"></output>
+      </div>
+      <small>Навчальна форма. Після підтвердження дані виводяться лише в консоль браузера.</small>
+    </form>
+  </main>
+  <footer class="wrap"><a href="index.html">← До галереї</a><span>Студентський книжковий клуб</span></footer>
+</body>
+</html>
